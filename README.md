@@ -315,7 +315,7 @@ TMS9918A) and `BIOS2.bin` (2.0.2, on the PICOVDP) headless, refuses any other
 emulator version or ROM hash, and also checks that `KeywordTbl` in each running
 ROM equals `tokens-1.6.json` / `tokens-2.0.json`. `--rom1`, `--rom2` and `--port`
 override the ROM files and the debug port — use them to point at ROMs built from
-the 6502-BIOS tags when the installed app still bundles older ones.
+the AC6502-BIOS tags when the installed app still bundles older ones.
 
 ### Release Build
 
@@ -356,9 +356,9 @@ bastok/
 
 ### Keeping in sync with the BIOS
 
-`src/Bastok/Tokens.ts` mirrors `KeywordTbl` in `6502-BIOS/BASIC.asm`, twice:
+`src/Bastok/Tokens.ts` mirrors `KeywordTbl` in `AC6502-BIOS/BASIC.asm`, twice:
 
-- `KEYWORDS_1` is the table on 6502-BIOS branch `v1.x`, final at tag `v1.6` (the
+- `KEYWORDS_1` is the table on AC6502-BIOS branch `v1.x`, final at tag `v1.6` (the
   last 1.x release). `src/test/fixtures/tokens-1.6.json` pins it; it was decoded
   once from `v1.6`'s `BIOS.bin`. (`KEYWORDS` and `TOK_MAX` are the 1.x values,
   as in bastok 1.0.)
@@ -390,9 +390,9 @@ exports `KEYWORDS_1`, `KEYWORDS_2`, `keywordsFor(bios)`, `tokenMax(bios)` and
 
 ## Related
 
-- [6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
-- [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the BASIC dialect this tokenizes for
-- [6502-BAS](https://github.com/AC6502/AC6502-BAS) — BASIC listings built with this tool
+- [AC6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
+- [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the BASIC dialect this tokenizes for
+- [AC6502-BAS](https://github.com/AC6502/AC6502-BAS) — BASIC listings built with this tool
 - [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) — run a tokenized `.prg` without hardware
 - [cffs](https://github.com/AC6502/AC6502-CFFS) — package the result onto a CompactFlash image
 - [6502-DOCS](https://github.com/acwright/6502-DOCS) — the documentation site: [where this tool fits in a cross-dev workflow](https://acwright.github.io/6502-DOCS/crossdev/tools)

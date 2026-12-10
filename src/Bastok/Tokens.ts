@@ -1,7 +1,7 @@
 // =============================================================================
 //   T O K E N   T A B L E
 //
-//   Transcribed from KeywordTbl in 6502-BIOS/BASIC.asm, once for BIOS 1.x (tag
+//   Transcribed from KeywordTbl in AC6502-BIOS/BASIC.asm, once for BIOS 1.x (tag
 //   v1.6) and once for BIOS 2.x (tag v2.0.2).  Order is significant:
 //   the token byte is TOK_BASE + (index in this array), so reordering changes
 //   the token values. The interpreter's keyword matcher walks the whole table
@@ -12,7 +12,7 @@
 export const TOK_BASE = 0x80
 
 /**
- * BIOS 1.x keywords in table order: KeywordTbl at 6502-BIOS tag v1.6, the
+ * BIOS 1.x keywords in table order: KeywordTbl at AC6502-BIOS tag v1.6, the
  * last 1.x release, so this table is final. Pinned by
  * src/test/fixtures/tokens-1.6.json.
  */
@@ -107,7 +107,7 @@ export const KEYWORDS_1: readonly string[] = [
 ]
 
 /**
- * BIOS 2.x keywords in table order: KeywordTbl at 6502-BIOS tag v2.0.2. The 1.x
+ * BIOS 2.x keywords in table order: KeywordTbl at AC6502-BIOS tag v2.0.2. The 1.x
  * table with $B4 BRK replaced by SCREEN, plus $D5-$E3. Pinned by
  * src/test/fixtures/tokens-2.0.json, a copy of the BIOS's own
  * tests/fixtures/tokens.json at v2.0.2 — unchanged from v2.0, which is why the

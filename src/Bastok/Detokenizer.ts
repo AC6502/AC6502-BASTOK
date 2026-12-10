@@ -11,7 +11,7 @@ export interface DetokenizeResult {
 /**
  * Converts a tokenized program image back into BASIC source text.
  *
- * This is a port of BasCmdList / BasPrintKeyword from 6502-BIOS/BASIC.asm:
+ * This is a port of BasCmdList / BasPrintKeyword from AC6502-BIOS/BASIC.asm:
  * decimal line number, one space, then the payload with token bytes expanded
  * to their keywords.
  *

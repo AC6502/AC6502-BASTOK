@@ -32,7 +32,7 @@ export interface TokenizeResult {
  * Converts BASIC source text into a tokenized program image.
  *
  * This is a port of BasProcessLine / BasCrunch / BasMatchKeyword / BasStoreLine
- * from 6502-BIOS/BASIC.asm, and deliberately reproduces the interpreter's
+ * from AC6502-BIOS/BASIC.asm, and deliberately reproduces the interpreter's
  * behaviour rather than improving on it -- including longest-match keyword
  * matching that still tokenizes keywords embedded in longer identifiers.
  */

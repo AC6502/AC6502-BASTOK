@@ -1,6 +1,6 @@
 // The token tables, pinned to the BIOS they mirror.
 //
-// tokens-1.6.json: KeywordTbl decoded from 6502-BIOS tag v1.6
+// tokens-1.6.json: KeywordTbl decoded from AC6502-BIOS tag v1.6
 //   (commit 8acb4fc1d410f523a0ba64308ac1c1d9e22098a2), BIOS.bin sha256
 //   4b4154afac681e26324d3f5a845e41770d977c05db1ef6516c9d2c5e210d8c56. Method:
 //   find the table by its first bytes "EN" $C4 "FO" $D2 (END, FOR), then read
@@ -9,7 +9,7 @@
 //   of v2.0.2's BIOS.bin reproduces v2.0.2's tests/fixtures/tokens.json byte for
 //   byte. Generated once; never regenerate it from Tokens.ts.
 //
-// tokens-2.0.json: a byte-identical copy of 6502-BIOS v2.0.2:tests/fixtures/tokens.json
+// tokens-2.0.json: a byte-identical copy of AC6502-BIOS v2.0.2:tests/fixtures/tokens.json
 //   (commit bd476a890656736cf16ccb9b2b7d2d2be3f60e79), sha256
 //   d7e569a6a0bbf8d31d0de38d94c5003e358258b1554e445e5aca7e6b688add61. Its
 //   BIOS.bin has sha256
