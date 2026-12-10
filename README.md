@@ -10,7 +10,7 @@ bastok
 ```
 
 A Node.js-based utility for converting BASIC source text to tokenized program
-images (`.prg` / `.bas`) for the [AC6502 BIOS](https://github.com/acwright/6502-BIOS),
+images (`.prg` / `.bas`) for the [AC6502 BIOS](https://github.com/AC6502/AC6502-BIOS),
 and back again. It knows both BASIC keyword tables: BIOS 1.x (1.6 and earlier) and
 BIOS 2.x. Write your BASIC on a real keyboard, tokenize it here, and drop
 the result straight onto a CompactFlash card or send it over XMODEM.
@@ -32,7 +32,7 @@ npm install -g bastok
 
 1. Clone the repository:
 ```
-git clone https://github.com/acwright/bastok.git
+git clone https://github.com/AC6502/AC6502-BASTOK.git
 cd bastok
 ```
 
@@ -390,16 +390,16 @@ exports `KEYWORDS_1`, `KEYWORDS_2`, `keywordsFor(bios)`, `tokenMax(bios)` and
 
 ## Related
 
-- [6502-ACE](https://github.com/acwright/6502-ACE) — the hardware, and the index of the whole family
-- [6502-BIOS](https://github.com/acwright/6502-BIOS) — the BASIC dialect this tokenizes for
-- [6502-BAS](https://github.com/acwright/6502-BAS) — BASIC listings built with this tool
+- [6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
+- [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the BASIC dialect this tokenizes for
+- [6502-BAS](https://github.com/AC6502/AC6502-BAS) — BASIC listings built with this tool
 - [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) — run a tokenized `.prg` without hardware
-- [cffs](https://github.com/acwright/cffs) — package the result onto a CompactFlash image
+- [cffs](https://github.com/AC6502/AC6502-CFFS) — package the result onto a CompactFlash image
 - [6502-DOCS](https://github.com/acwright/6502-DOCS) — the documentation site: [where this tool fits in a cross-dev workflow](https://acwright.github.io/6502-DOCS/crossdev/tools)
 
 ## License
 
-MIT: [https://github.com/acwright/bastok/blob/main/LICENSE](https://github.com/acwright/bastok/blob/main/LICENSE)
+MIT: [https://github.com/AC6502/AC6502-BASTOK/blob/main/LICENSE](https://github.com/AC6502/AC6502-BASTOK/blob/main/LICENSE)
 
 ## Credits
 
