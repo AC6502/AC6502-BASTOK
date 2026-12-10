@@ -17,8 +17,8 @@ the result straight onto a CompactFlash card or send it over XMODEM.
 
 Inspired by the `petcat` utility distributed with the VICE emulator.
 
-> 📖 **Guide:** [AC6502 Documentation](https://acwright.github.io/6502-DOCS/) — the user's and programmer's guide for the whole family.
-> See [the tool belt](https://acwright.github.io/6502-DOCS/crossdev/tools) and [BASIC in a cross-dev workflow](https://acwright.github.io/6502-DOCS/crossdev/basic).
+> 📖 **Guide:** [AC6502 Documentation](https://docs.ac6502.org/) — the user's and programmer's guide for the whole family.
+> See [the tool belt](https://docs.ac6502.org/crossdev/tools) and [BASIC in a cross-dev workflow](https://docs.ac6502.org/crossdev/basic).
 
 ## Installation
 
@@ -309,7 +309,7 @@ npm run capture:rom              # re-capture and write the file
 npm run capture:rom -- --check   # re-capture and fail on any difference
 ```
 
-This needs [AC6502 Emulator](https://github.com/acwright/6502-EMULATOR) 3.1.1
+This needs [AC6502 Emulator](https://github.com/AC6502/AC6502-EMULATOR) 3.1.1
 installed (the `6502` command). The script boots its bundled `BIOS.bin` (1.6, on the
 TMS9918A) and `BIOS2.bin` (2.0.2, on the PICOVDP) headless, refuses any other
 emulator version or ROM hash, and also checks that `KeywordTbl` in each running
@@ -393,9 +393,9 @@ exports `KEYWORDS_1`, `KEYWORDS_2`, `keywordsFor(bios)`, `tokenMax(bios)` and
 - [AC6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
 - [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the BASIC dialect this tokenizes for
 - [AC6502-BAS](https://github.com/AC6502/AC6502-BAS) — BASIC listings built with this tool
-- [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) — run a tokenized `.prg` without hardware
+- [AC6502-EMULATOR](https://github.com/AC6502/AC6502-EMULATOR) — run a tokenized `.prg` without hardware
 - [cffs](https://github.com/AC6502/AC6502-CFFS) — package the result onto a CompactFlash image
-- [6502-DOCS](https://github.com/acwright/6502-DOCS) — the documentation site: [where this tool fits in a cross-dev workflow](https://acwright.github.io/6502-DOCS/crossdev/tools)
+- [AC6502-DOCS](https://github.com/AC6502/AC6502-DOCS) — the documentation site: [where this tool fits in a cross-dev workflow](https://docs.ac6502.org/crossdev/tools)
 
 ## License
 
