@@ -36,7 +36,7 @@ test('links lines against the load address', () => {
   assert.equal(buffer.readUInt16LE(12), 0)
 })
 
-test('honours a custom load address', () => {
+test('honors a custom load address', () => {
   const bastok = new Bastok()
   bastok.address = 0x1000
   assert.equal(bastok.tokenize('10 END\n').buffer.readUInt16LE(0), 0x1006)

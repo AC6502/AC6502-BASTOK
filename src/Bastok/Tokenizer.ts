@@ -33,7 +33,7 @@ export interface TokenizeResult {
  *
  * This is a port of BasProcessLine / BasCrunch / BasMatchKeyword / BasStoreLine
  * from AC6502-BIOS/BASIC.asm, and deliberately reproduces the interpreter's
- * behaviour rather than improving on it -- including longest-match keyword
+ * behavior rather than improving on it -- including longest-match keyword
  * matching that still tokenizes keywords embedded in longer identifiers.
  */
 export class Tokenizer {
