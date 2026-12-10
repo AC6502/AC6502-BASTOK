@@ -94,7 +94,7 @@ on 1.x and 2.x. `-b` / `--bios` says which BIOS the program is for:
 - `--bios 1` (the default) — BIOS 1.x, such as 1.6 on the COB, DEV, KIM, VCS,
   PicoCalc and an ACE with the TMS9918A. It's also what the emulator runs by
   default (`6502 run`, `--vdp tms9918a`).
-- `--bios 2` — BIOS 2.x, on an ACE with the 6502-PICOVDP
+- `--bios 2` — BIOS 2.x, on an ACE with the AC6502-PICOVDP
   (`6502 run --vdp picovdp`).
 
 ```
