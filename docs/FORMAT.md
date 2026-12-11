@@ -69,7 +69,7 @@ Transcribed from `KeywordTbl` in `BASIC.asm`. Run `bastok --tokens` (or
 `bastok` is a port of `BasCrunch` / `BasMatchKeyword` / `BasStoreLine` from
 `BASIC.asm`, and reproduces what the interpreter does rather than improving on
 it. Typing your source in by hand gives the same bytes; the tests check that
-against both ROMs (see [Checking against the ROMs](DEVELOPMENT.md#checking-against-the-roms)).
+against both ROMs (see [Checks](CONTRIBUTING.md#checks)).
 
 - **Case is folded** to uppercase outside of quoted strings. Text inside quotes,
   and everything after `REM`, is kept exactly as written.

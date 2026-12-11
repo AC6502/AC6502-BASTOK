@@ -176,8 +176,8 @@ exports `KEYWORDS_1`, `KEYWORDS_2`, `keywordsFor(bios)`, `tokenMax(bios)` and
 
 - **[docs/FORMAT.md](docs/FORMAT.md):** the program image's layout, the token tables of BIOS 1.x and 2.x, and
   exactly how the tokenizer crunches a line, with its limits and errors.
-- **[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md):** running the tests, checking `bastok` against the ROMs themselves,
-  the project's layout, releasing it, and keeping its keyword tables in step with the BIOS.
+- **[docs/CONTRIBUTING.md](docs/CONTRIBUTING.md):** the project's layout, keeping its keyword tables in step with the
+  BIOS, releasing it, running the tests and checking `bastok` against the ROMs themselves.
 
 To put a program on a card image, use [cffs](https://github.com/AC6502/AC6502-CFFS); to run one without hardware,
 the [AC6502 Emulator](https://github.com/AC6502/AC6502-EMULATOR). [AC6502-BAS](https://github.com/AC6502/AC6502-BAS)
