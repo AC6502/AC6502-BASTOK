@@ -183,8 +183,7 @@ To put a program on a card image, use [cffs](https://github.com/AC6502/AC6502-CF
 the [AC6502 Emulator](https://github.com/AC6502/AC6502-EMULATOR). [AC6502-BAS](https://github.com/AC6502/AC6502-BAS)
 has BASIC listings built with this tool.
 
-AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org) and
-[the family in the docs](https://docs.ac6502.org/family/).
+AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org).
 
 ## License
 
