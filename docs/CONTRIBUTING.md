@@ -98,8 +98,8 @@ npm run capture:rom              # re-capture and write the file
 npm run capture:rom -- --check   # re-capture and fail on any difference
 ```
 
-The script boots the emulator's bundled `BIOS.bin` (1.6, on the TMS9918A) and `BIOS2.bin` (2.0.2, on the PICOVDP)
-headless, refuses any other emulator version or ROM hash, and also checks that `KeywordTbl` in each running ROM equals
+The script boots BIOS 1.6 (on the TMS9918A) and 2.0.2 (on the PICOVDP) headless in the emulator it was captured on, 3.1.1,
+which bundled both. It refuses any other emulator version or ROM hash, and also checks that `KeywordTbl` in each running ROM equals
 `tokens-1.6.json` / `tokens-2.0.json`. `--rom1`, `--rom2` and `--port` override the ROM files and the debug port:
 use them to point at ROMs built from the AC6502-BIOS tags when the installed app bundles other ones.
 

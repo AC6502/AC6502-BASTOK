@@ -7,7 +7,7 @@ CompactFlash card or over XMODEM.
 
 **[Website](https://ac6502.org)** · **[Docs](https://docs.ac6502.org/crossdev/tools)** · **[Install](#install)**
 
-It knows both BASIC keyword tables: BIOS 1.x (1.6 and earlier) and BIOS 2.x. The docs'
+It knows both BASIC keyword tables: BIOS 1.x and BIOS 2.x. The docs'
 [BASIC in a cross-dev workflow](https://docs.ac6502.org/crossdev/basic) shows where it fits.
 
 ## Install
@@ -66,7 +66,7 @@ bastok -o - game.prg
 BIOS 2.x added keywords to BASIC, so the same text can crunch to different bytes
 on 1.x and 2.x. `-b` / `--bios` says which BIOS the program is for:
 
-- `--bios 1` (the default) — BIOS 1.x, such as 1.6 on the COB, DEV, KIM, VCS,
+- `--bios 1` (the default) — BIOS 1.x, on the COB, DEV, KIM, VCS,
   PicoCalc and an ACE with the TMS9918A. It's also what the emulator runs by
   default (`6502 run`, `--vdp tms9918a`).
 - `--bios 2` — BIOS 2.x, on an ACE with the AC6502-PICOVDP
